@@ -1,0 +1,8 @@
+Dépose ici les icônes des matières (PNG de préférence, fond transparent).
+Le nom du fichier = nom de la matière en minuscules, sans accents :
+
+  linux.png, sql.png, windows.png, anglais.png,
+  docker.png, supervision.png, python.png, mspr.png
+
+Une matière sans fichier affiche une icône de livre par défaut.
+Une matière "Réseaux & Sécu" cherchera reseaux-secu.png.

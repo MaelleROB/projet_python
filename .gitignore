@@ -1,0 +1,26 @@
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Caches Python et pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Builds PyInstaller / Flet (.exe)
+build/
+dist/
+*.spec
+*.exe
+
+# Données personnelles locales de l'application
+cours.db
+cours.db-*
+settings.json
+user_icons/
+
+# Fichiers système Windows
+desktop.ini
+Thumbs.db

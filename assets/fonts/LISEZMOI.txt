@@ -1,0 +1,2 @@
+Optionnel : dépose ici un fichier de police (.ttf ou .otf).
+Le premier trouvé sera utilisé automatiquement dans toute l'application.
